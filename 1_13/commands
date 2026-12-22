@@ -1,0 +1,2 @@
+docker build --platform linux/amd64 -t backend .
+docker run -p 5001:5001 backend
